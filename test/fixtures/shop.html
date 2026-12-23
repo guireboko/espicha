@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Tea shop</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0; font: 16px/1.5 Arial, sans-serif; color: #1c2b24; background: #fff }
+  header { position: relative; display: flex; align-items: center; height: 64px; padding: 0 24px; border-bottom: 1px solid #d5ddd8 }
+  header nav { display: flex; gap: 24px; white-space: nowrap }
+  header a { color: inherit; text-decoration: none }
+  .account { position: absolute; right: 24px }
+  main { padding: 24px; max-width: 760px }
+  .card { display: flex; align-items: center; gap: 16px; padding: 16px; border: 1px solid #d5ddd8; border-radius: 8px; margin-top: 16px }
+  .card div { flex: 1; min-width: 0 }
+  .card h2 { margin: 0; font-size: 18px }
+  .card p { margin: 0 }
+  .buy { width: 120px; height: 40px; border: 0; border-radius: 6px; background: #14633f; color: #fff; font: inherit; white-space: nowrap }
+  .tag { width: 88px; overflow: hidden; white-space: nowrap; background: #e4efe9; padding: 2px 8px; border-radius: 4px }
+</style>
+<header>
+  <nav><a href="#">Teas</a><a href="#">Teapots</a><a href="#">Gift boxes</a><a href="#">Our growers</a></nav>
+  <a class="account" href="#">Your account</a>
+</header>
+<main>
+  <h1>Green teas</h1>
+  <p>Picked in spring and packed the same week. Every order over 40 euros ships for free.</p>
+  <section class="card">
+    <div><h2>Sencha</h2><p>Fresh and grassy, for every day.</p></div>
+    <span class="tag">In stock</span>
+    <button class="buy">Add to cart</button>
+  </section>
+  <section class="card">
+    <div><h2>Gyokuro</h2><p>Grown in the shade, sweet and full.</p></div>
+    <span class="tag">Low stock</span>
+    <button class="buy">Add to cart</button>
+  </section>
+</main>
+</html>
