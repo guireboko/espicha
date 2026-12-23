@@ -1,0 +1,68 @@
+{
+  "name": "espicha",
+  "version": "0.1.0",
+  "description": "Stretch the text of a page step by step in a real browser and learn which labels break, and at what length. CLI and Playwright matcher.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/guireboko/espicha.git"
+  },
+  "homepage": "https://github.com/guireboko/espicha#readme",
+  "bugs": "https://github.com/guireboko/espicha/issues",
+  "type": "module",
+  "keywords": [
+    "i18n",
+    "l10n",
+    "pseudo-localization",
+    "text-expansion",
+    "overflow",
+    "truncation",
+    "layout",
+    "playwright",
+    "testing"
+  ],
+  "bin": {
+    "espicha": "dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./test": {
+      "types": "./dist/test.d.ts",
+      "default": "./dist/test.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "clean": "node -e \"fs.rmSync('dist',{recursive:true,force:true})\"",
+    "build": "npm run clean && tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && playwright test",
+    "prepack": "npm run build"
+  },
+  "peerDependencies": {
+    "@playwright/test": ">=1.49",
+    "playwright": ">=1.49"
+  },
+  "peerDependenciesMeta": {
+    "@playwright/test": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^22.20.8",
+    "playwright": "^1.66.1",
+    "typescript": "^7.1.2"
+  }
+}
