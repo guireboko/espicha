@@ -168,7 +168,7 @@ Two maintained tools already find text that breaks when it gets longer. They do 
 - **[Zenbreak](https://github.com/Flxyzz/zenbreak)** does similar stress tests in a browser extension, for exploring by hand.
 - **[pseudo-localization](https://github.com/tryggvigy/pseudo-localization)** changes the text and leaves the looking to you.
 
-espicha is for one question we did not find answered in their documentation: how much longer can this label get before it breaks?
+espicha is for one question I did not find answered in their documentation: how much longer can this label get before it breaks?
 
 ## Contributing
 
